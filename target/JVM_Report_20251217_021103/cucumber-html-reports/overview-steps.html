@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>OMR Branch API Automation</td>
+      <td>17 Dec 2025, 02:11</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.CommonStep.user_should_verify_the_status_code_is(int)</td>
+              <td>7</td>
+              <td class="duration" data-value="1708728">0.001</td>
+              <td class="duration" data-value="1708728">0.005</td>
+              <td class="duration" data-value="11961100">0.011</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC001_LoginStep.userAddsBasicAuthenticationForLogin()</td>
+              <td>1</td>
+              <td class="duration" data-value="267074600">0.267</td>
+              <td class="duration" data-value="267074600">0.267</td>
+              <td class="duration" data-value="267074600">0.267</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC001_LoginStep.userAddsRequiredLoginHeaders()</td>
+              <td>1</td>
+              <td class="duration" data-value="1556556400">1.556</td>
+              <td class="duration" data-value="1556556400">1.556</td>
+              <td class="duration" data-value="1556556400">1.556</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC001_LoginStep.userSendsRequestToTheLoginEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="1780716900">1.780</td>
+              <td class="duration" data-value="1780716900">1.780</td>
+              <td class="duration" data-value="1780716900">1.780</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC001_LoginStep.userShouldVerifyTheLoginResponseBodyContainsFirstNameAndSaveTheLogtoken(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="279846900">0.279</td>
+              <td class="duration" data-value="279846900">0.279</td>
+              <td class="duration" data-value="279846900">0.279</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsHeadersAndBearerAuthorizationForAccessingAddressEndpoints()</td>
+              <td>3</td>
+              <td class="duration" data-value="2144366">0.002</td>
+              <td class="duration" data-value="2144366">0.002</td>
+              <td class="duration" data-value="6433100">0.006</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsHeadersAndBearerAuthorizationForAccessingGetAddressEndpoints()</td>
+              <td>1</td>
+              <td class="duration" data-value="1002100">0.001</td>
+              <td class="duration" data-value="1002100">0.001</td>
+              <td class="duration" data-value="1002100">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsHeadersForCityList()</td>
+              <td>1</td>
+              <td class="duration" data-value="9473200">0.009</td>
+              <td class="duration" data-value="9473200">0.009</td>
+              <td class="duration" data-value="9473200">0.009</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsHeadersForStateList()</td>
+              <td>1</td>
+              <td class="duration" data-value="4686600">0.004</td>
+              <td class="duration" data-value="4686600">0.004</td>
+              <td class="duration" data-value="4686600">0.004</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsRequestBodyForAddNewAddress(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="14384100">0.014</td>
+              <td class="duration" data-value="14384100">0.014</td>
+              <td class="duration" data-value="14384100">0.014</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsRequestBodyToUpdateAddress(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="9855900">0.009</td>
+              <td class="duration" data-value="9855900">0.009</td>
+              <td class="duration" data-value="9855900">0.009</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsRequestBodyWithAddressId()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userAddsRequestBodyWithStateIdForCityList()</td>
+              <td>1</td>
+              <td class="duration" data-value="135424100">0.135</td>
+              <td class="duration" data-value="135424100">0.135</td>
+              <td class="duration" data-value="135424100">0.135</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userSendsRequestToAddUserAddressEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="367032000">0.367</td>
+              <td class="duration" data-value="367032000">0.367</td>
+              <td class="duration" data-value="367032000">0.367</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userSendsRequestToCityListEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="400226600">0.400</td>
+              <td class="duration" data-value="400226600">0.400</td>
+              <td class="duration" data-value="400226600">0.400</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userSendsRequestToDeleteAddressEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userSendsRequestToGetUserAddressEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userSendsRequestToStateListEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="247558500">0.247</td>
+              <td class="duration" data-value="247558500">0.247</td>
+              <td class="duration" data-value="247558500">0.247</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userSendsRequestToUpdateUserAddressEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="232875300">0.232</td>
+              <td class="duration" data-value="232875300">0.232</td>
+              <td class="duration" data-value="232875300">0.232</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userShouldVerifyTheAddUserAddressResponseMessageMatchesAndSaveTheAddressId(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="49538900">0.049</td>
+              <td class="duration" data-value="49538900">0.049</td>
+              <td class="duration" data-value="49538900">0.049</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userShouldVerifyTheCityListResponseMessageMatchesAndSaveTheCityId(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="34461300">0.034</td>
+              <td class="duration" data-value="34461300">0.034</td>
+              <td class="duration" data-value="34461300">0.034</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userShouldVerifyTheDeleteAddressResponseMessageMatches(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userShouldVerifyTheGetUserAddressResponseMessageMatches(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userShouldVerifyTheStateListResponseMessageMatchesAndSaveTheStateId(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="32082100">0.032</td>
+              <td class="duration" data-value="32082100">0.032</td>
+              <td class="duration" data-value="32082100">0.032</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.stepdefinition.TC002_AddressStep.userShouldVerifyTheUpdateUserAddressResponseMessageMatches(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="14781500">0.014</td>
+              <td class="duration" data-value="14781500">0.014</td>
+              <td class="duration" data-value="14781500">0.014</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>25</td>
+            <td>33</td>
+            <td class="duration">0.165</td>
+            <td class="duration">1.780</td>
+            <td class="duration">5.455</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
